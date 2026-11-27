@@ -6,11 +6,11 @@ import { Container, ButtonLink } from "@/components/primitives";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "AI Integration",
+  title: "AI Integration and AI Agents for Businesses in Nigeria",
   description:
-    "Two kinds of work. Agents and automation placed inside the workflows you already run, which is what AI adoption means. And AI built on your own documents and records, with retrieval, sources and governance. Pilot first, priced as build plus run.",
+    "AI integration for Nigerian businesses from five staff upwards. AI agents and workflow automation inside the processes you already run, and enterprise AI systems built on your own documents (RAG), kept in your environment. Lagos.",
   alternates: { canonical: `${site.url}/operations-core/ai-integration` },
-  openGraph: { title: "AI Integration | MorningEdge Systems", url: `${site.url}/operations-core/ai-integration` },
+  openGraph: { title: "AI Integration and AI Agents for Businesses in Nigeria | MorningEdge Systems", description: "AI integration for Nigerian businesses from five staff upwards. AI agents and workflow automation inside the processes you already run, and enterprise AI systems built on your own documents (RAG), kept in your environment. Lagos.", url: `${site.url}/operations-core/ai-integration` },
 };
 
 const serviceJsonLd = {

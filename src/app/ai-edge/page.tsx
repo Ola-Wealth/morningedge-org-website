@@ -7,11 +7,11 @@ import { Container, ButtonLink } from "@/components/primitives";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "The AI Edge",
+  title: "AI Adoption Training for Staff in Nigeria | Microsoft 365 Copilot",
   description:
-    "AI enablement for your workforce. Your staff produce more using Microsoft 365 Copilot inside the tools your company already pays for. Usage written into the contract.",
+    "AI adoption training for Nigerian companies. Your staff learn to use Microsoft 365 Copilot in Outlook, Excel, Word and Teams, the tools you already pay for. Lagos-based, with usage measured at day 30, 60 and 90.",
   alternates: { canonical: `${site.url}/ai-edge` },
-  openGraph: { title: "The AI Edge | MorningEdge Systems", url: `${site.url}/ai-edge` },
+  openGraph: { title: "AI Adoption Training for Staff in Nigeria | Microsoft 365 Copilot | MorningEdge Systems", description: "AI adoption training for Nigerian companies. Your staff learn to use Microsoft 365 Copilot in Outlook, Excel, Word and Teams, the tools you already pay for. Lagos-based, with usage measured at day 30, 60 and 90.", url: `${site.url}/ai-edge` },
 };
 
 const serviceJsonLd = {

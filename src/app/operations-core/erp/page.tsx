@@ -6,11 +6,11 @@ import { Container, ButtonLink } from "@/components/primitives";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Enterprise Resource Planning",
+  title: "ERPNext Implementation in Nigeria | ERP for Groups",
   description:
-    "One centralised system holding all operations and all financials, built on ERPNext. Open source, configured for Nigerian reality: naira, VAT, WHT, FIRS, multi-entity consolidation, NDPA.",
+    "ERPNext implementation in Lagos, Nigeria by an ERPNext-certified lead. One ERP system for operations and finance, configured for naira, VAT, WHT, FIRS, multi-entity consolidation and NDPA. You own the system, no licence fee.",
   alternates: { canonical: `${site.url}/operations-core/erp` },
-  openGraph: { title: "Enterprise Resource Planning | MorningEdge Systems", url: `${site.url}/operations-core/erp` },
+  openGraph: { title: "ERPNext Implementation in Nigeria | ERP for Groups | MorningEdge Systems", description: "ERPNext implementation in Lagos, Nigeria by an ERPNext-certified lead. One ERP system for operations and finance, configured for naira, VAT, WHT, FIRS, multi-entity consolidation and NDPA. You own the system, no licence fee.", url: `${site.url}/operations-core/erp` },
 };
 
 const serviceJsonLd = {

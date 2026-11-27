@@ -23,16 +23,26 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "MorningEdge Systems | Business Operations, People and Systems",
+    default: "MorningEdge Systems | AI Integration, AI Adoption and ERP in Nigeria",
     template: "%s | MorningEdge Systems",
   },
   description:
-    "A Nigerian company loses output in two places: its people and its systems. MorningEdge fixes both. AI enablement for your workforce, and software that runs your operation on one system.",
+    "AI integration, AI adoption and enterprise AI systems for Nigerian businesses. We train your staff on Microsoft 365 Copilot, build AI agents and workflow automation, and implement ERPNext. Lagos, from five staff upwards.",
   keywords: [
     "business operations Nigeria",
     "ERPNext implementation Lagos",
     "Microsoft 365 Copilot training",
     "AI integration",
+    "AI integration Nigeria",
+    "AI adoption",
+    "AI adoption Nigeria",
+    "enterprise AI",
+    "enterprise AI Nigeria",
+    "AI systems",
+    "AI agents Nigeria",
+    "workflow automation Lagos",
+    "RAG",
+    "AI consulting Lagos",
     "AI enablement",
     "enterprise resource planning Nigeria",
     "operations consulting Lagos",
@@ -62,6 +72,13 @@ export const metadata: Metadata = {
     googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   },
   alternates: { canonical: site.url },
+  // Paste the code from Google Search Console / Bing Webmaster Tools into these env vars.
+  verification: {
+    google: process.env.GOOGLE_SITE_VERIFICATION || undefined,
+    other: process.env.BING_SITE_VERIFICATION
+      ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION }
+      : undefined,
+  },
 };
 
 const orgJsonLd = {
@@ -80,6 +97,27 @@ const orgJsonLd = {
   founder: { "@type": "Person", name: "Olamilekan E. Wealth" },
   foundingDate: "2022",
   areaServed: { "@type": "Country", name: "Nigeria" },
+  knowsAbout: [
+    "AI integration",
+    "AI adoption",
+    "Enterprise AI",
+    "AI agents",
+    "Workflow automation",
+    "Retrieval-augmented generation (RAG)",
+    "Microsoft 365 Copilot",
+    "ERPNext",
+    "Enterprise resource planning",
+  ],
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Services",
+    itemListElement: [
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "AI adoption training (Microsoft 365 Copilot)", url: `${site.url}/ai-edge` } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "AI integration: agents and workflow automation", url: `${site.url}/operations-core/ai-integration` } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Native AI builds on your own documents (RAG)", url: `${site.url}/operations-core/ai-integration` } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "ERPNext implementation", url: `${site.url}/operations-core/erp` } },
+    ],
+  },
   sameAs: [site.linkedin],
 };
 

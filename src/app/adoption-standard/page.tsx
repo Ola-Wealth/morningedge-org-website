@@ -5,11 +5,11 @@ import { Container, ButtonLink } from "@/components/primitives";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "The Adoption Standard",
+  title: "AI Adoption, Measured | The Adoption Standard",
   description:
-    "Training firms deliver attendance. Implementers deliver go-live. MorningEdge writes measured usage into the contract, baselined before delivery and measured at day 30, 60 and 90.",
+    "Most AI adoption programmes stop at training attendance or go-live. MorningEdge writes measured usage into the contract, baselined before delivery and measured at day 30, 60 and 90.",
   alternates: { canonical: `${site.url}/adoption-standard` },
-  openGraph: { title: "The Adoption Standard | MorningEdge Systems", url: `${site.url}/adoption-standard` },
+  openGraph: { title: "AI Adoption, Measured | The Adoption Standard | MorningEdge Systems", description: "Most AI adoption programmes stop at training attendance or go-live. MorningEdge writes measured usage into the contract, baselined before delivery and measured at day 30, 60 and 90.", url: `${site.url}/adoption-standard` },
 };
 
 const rows = [

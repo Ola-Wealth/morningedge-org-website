@@ -7,11 +7,11 @@ import { Container, ButtonLink } from "@/components/primitives";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "The Operations Core",
+  title: "Enterprise AI and ERP Systems for Nigerian Businesses",
   description:
-    "Software that does the work. One system holding every operation and every naira, built on ERPNext. Plus AI Integration: agents and automation inside the workflows you already run, and AI built on your own documents and records.",
+    "Enterprise AI systems and ERP for Nigerian businesses. ERPNext implementation for naira, VAT and multi-entity groups, plus AI integration: agents, workflow automation and AI built on your own documents. Lagos.",
   alternates: { canonical: `${site.url}/operations-core` },
-  openGraph: { title: "The Operations Core | MorningEdge Systems", url: `${site.url}/operations-core` },
+  openGraph: { title: "Enterprise AI and ERP Systems for Nigerian Businesses | MorningEdge Systems", description: "Enterprise AI systems and ERP for Nigerian businesses. ERPNext implementation for naira, VAT and multi-entity groups, plus AI integration: agents, workflow automation and AI built on your own documents. Lagos.", url: `${site.url}/operations-core` },
 };
 
 const lines = [

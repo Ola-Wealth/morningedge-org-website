@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/approach", priority: 0.7, freq: "monthly" },
     { path: "/about", priority: 0.7, freq: "monthly" },
     { path: "/contact", priority: 0.7, freq: "yearly" },
+    { path: "/book", priority: 0.6, freq: "yearly" },
     { path: "/legal/privacy", priority: 0.3, freq: "yearly" },
     { path: "/legal/terms", priority: 0.3, freq: "yearly" },
   ];
