@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import { nav } from "@/lib/site";
+import { nav, cta } from "@/lib/site";
 import ThemeToggle from "@/components/ThemeToggle";
 
 /**
@@ -20,7 +20,8 @@ export default function Navbar() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
-  const isActive = (href: string) => pathname === href || pathname.startsWith(href + "/");
+  const isActive = (href: string) =>
+    href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(href + "/");
 
   // Close on navigation, so the panel never survives a page change.
   useEffect(() => {
@@ -53,10 +54,10 @@ export default function Navbar() {
           <ThemeToggle />
 
           <Link
-            href="/contact"
+            href={cta.href}
             className="pressable hidden whitespace-nowrap rounded-lg bg-(--navy) px-4 py-2.5 text-sm font-medium text-white shadow-[0_8px_22px_-8px_rgba(26,26,181,0.55)] hover:bg-(--navy-dark) sm:inline-flex"
           >
-            Book a diagnostic
+            {cta.label}
           </Link>
 
           <button
@@ -101,11 +102,11 @@ export default function Navbar() {
                   </Link>
                 ))}
                 <Link
-                  href="/contact"
+                  href={cta.href}
                   onClick={() => setOpen(false)}
                   className="pressable mt-4 rounded-lg bg-(--navy) px-5 py-3.5 text-center text-sm font-medium text-white shadow-[0_8px_22px_-8px_rgba(26,26,181,0.55)] sm:hidden"
                 >
-                  Book a diagnostic
+                  {cta.label}
                 </Link>
           </div>
         </nav>

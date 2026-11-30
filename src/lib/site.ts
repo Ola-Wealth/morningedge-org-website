@@ -16,7 +16,7 @@ export const site = {
   linkedin: "https://www.linkedin.com/company/morningedgesystems",
   facebook: "https://www.facebook.com/morningedgesystems",
   instagram: "https://www.instagram.com/morningedgesystems",
-  brandLine: "Scale is not hired. It is built.",
+  brandLine: "Make More. Waste Less. Compete Better.",
   conviction: "Execution is not an accident. It is architecture.",
   founded: "Founded 2022. Incorporated as MorningEdge Dynamic Systems Limited in 2026.",
 };
@@ -32,10 +32,10 @@ export const socials = [
 ] as const;
 
 export const nav = [
-  { href: "/ai-edge", label: "The AI Edge" },
-  { href: "/operations-core", label: "The Operations Core" },
-  { href: "/adoption-standard", label: "Adoption Standard" },
-  { href: "/approach", label: "Approach" },
-  { href: "/scorecard", label: "AI Exposure Check" },
+  { href: "/", label: "Home" },
+  { href: "/services", label: "Services" },
   { href: "/about", label: "About" },
 ];
+
+/** Where "Book a Consultation" goes, everywhere on the site. */
+export const cta = { href: "/contact", label: "Book a Consultation" };

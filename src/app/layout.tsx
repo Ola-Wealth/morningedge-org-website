@@ -53,9 +53,9 @@ export const metadata: Metadata = {
   authors: [{ name: "Olamilekan E. Wealth", url: site.url }],
   creator: site.legalName,
   openGraph: {
-    title: "MorningEdge Systems | We build businesses that execute.",
+    title: "MorningEdge Systems | Make More. Waste Less. Compete Better.",
     description:
-      "AI enablement for your people. Software that runs your operation. Two products. One outcome. We write adoption into the contract.",
+      "We help businesses increase revenue capacity, cut operating costs and get more from their people, through AI, automation and business systems.",
     siteName: "MorningEdge Systems",
     url: site.url,
     type: "website",
@@ -63,9 +63,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "MorningEdge Systems | We build businesses that execute.",
+    title: "MorningEdge Systems | Make More. Waste Less. Compete Better.",
     description:
-      "AI enablement for your people. Software that runs your operation. Two products. One outcome.",
+      "AI, automation and business systems that help businesses make more, waste less and compete better.",
   },
   robots: {
     index: true,
@@ -91,7 +91,7 @@ const orgJsonLd = {
   url: site.url,
   logo: `${site.url}/logo.png`,
   description:
-    "Business operations firm in Lagos, Nigeria. AI enablement for the workforce, and software that runs the operation on one system.",
+    "Business performance firm in Lagos, Nigeria. AI adoption training, AI integration and workflow automation, CRM and ERPNext implementation.",
   email: site.email,
   telephone: site.phone,
   address: { "@type": "PostalAddress", addressLocality: "Lagos", addressCountry: "NG" },

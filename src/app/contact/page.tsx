@@ -80,7 +80,7 @@ function ContactForm() {
           <input id="company" name="company" type="text" required placeholder="Company name" className={field} />
         </div>
         <div className="flex flex-col gap-2">
-          <label htmlFor="role" className={labelClass}>Your role</label>
+          <label htmlFor="role" className={labelClass}>Your position</label>
           <input id="role" name="role" type="text" required placeholder="e.g. Managing Director" className={field} />
         </div>
       </div>
@@ -98,40 +98,40 @@ function ContactForm() {
           </select>
         </div>
         <div className="flex flex-col gap-2">
-          <label htmlFor="entities" className={labelClass}>Number of entities or locations</label>
-          <select id="entities" name="entities" className={`${field} cursor-pointer`} defaultValue="">
+          <label htmlFor="contactMethod" className={labelClass}>Preferred contact method</label>
+          <select id="contactMethod" name="contactMethod" className={`${field} cursor-pointer`} defaultValue="">
             <option value="" disabled>Select</option>
-            <option>One</option>
-            <option>Two to five</option>
-            <option>Six or more</option>
+            <option>Email</option>
+            <option>Phone call</option>
+            <option>WhatsApp</option>
           </select>
         </div>
       </div>
 
       <div className="flex flex-col gap-2">
-        <label htmlFor="systems" className={labelClass}>Current systems in use</label>
-        <input id="systems" name="systems" type="text" placeholder="e.g. Excel, Sage, QuickBooks, in-house tools" className={field} />
-      </div>
-
-      <div className="flex flex-col gap-2">
-        <label htmlFor="pillar" className={labelClass}>What are you here for</label>
-        <select id="pillar" name="pillar" className={`${field} cursor-pointer`} defaultValue="">
+        <label htmlFor="pillar" className={labelClass}>Main business challenge</label>
+        <select id="pillar" name="pillar" required className={`${field} cursor-pointer`} defaultValue="">
           <option value="" disabled>Select</option>
-          <option>The AI Edge: enabling my people</option>
-          <option>The Operations Core: ERP on one system</option>
-          <option>The Operations Core: AI Integration</option>
-          <option>Not sure yet</option>
+          <option>Increasing revenue and improving sales</option>
+          <option>Reducing operational costs</option>
+          <option>Automating manual processes</option>
+          <option>Centralising business operations</option>
+          <option>Improving employee productivity with AI</option>
+          <option>Implementing AI-powered systems</option>
+          <option>Corporate AI training</option>
+          <option>Other</option>
         </select>
       </div>
 
+
       <div className="flex flex-col gap-2">
-        <label htmlFor="breaking" className={labelClass}>What is breaking</label>
+        <label htmlFor="breaking" className={labelClass}>Tell us a little more</label>
         <textarea
           id="breaking"
           name="breaking"
           rows={5}
           required
-          placeholder="Describe what is not working, and what it is costing you."
+          placeholder="What is slowing the business down, and what would you like to change?"
           className={`${field} resize-none`}
         />
       </div>
@@ -145,7 +145,7 @@ function ContactForm() {
         disabled={status === "loading"}
         className="mt-1 inline-flex items-center justify-center gap-2 self-start rounded-md bg-(--navy) px-7 py-3.5 text-sm font-medium text-white transition-colors hover:bg-(--navy-dark) disabled:opacity-60"
       >
-        {status === "loading" ? <><Loader2 size={16} className="animate-spin" /> Sending</> : <>Book a diagnostic <ArrowRight size={16} /></>}
+        {status === "loading" ? <><Loader2 size={16} className="animate-spin" /> Sending</> : <>Book a Consultation <ArrowRight size={16} /></>}
       </button>
     </form>
   );
@@ -158,12 +158,12 @@ export default function ContactPage() {
         <Container className="py-20 lg:py-28">
           <Reveal className="max-w-4xl">
             <h1 className="mt-5 text-balance text-4xl leading-[1.08] sm:text-5xl lg:text-6xl">
-              Tell us what is breaking.
+              Book a consultation.
             </h1>
             <p className="measure mt-8 text-lg leading-relaxed text-(--ink-soft)">
-              This is a qualifying form, not a mailbox. The more precise you are about the problem, the
-              faster we can tell you whether we are the right firm for it. Not every enquiry becomes an
-              engagement, and we will say so plainly.
+              Tell us about your business and the challenge in front of you. It takes two minutes. We read
+              every enquiry ourselves, reply within two business days, and will tell you plainly whether we
+              can help.
             </p>
           </Reveal>
         </Container>

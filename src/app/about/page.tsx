@@ -1,64 +1,106 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { ArrowRight } from "lucide-react";
 import Reveal from "@/components/Reveal";
-import { Container, ButtonLink } from "@/components/primitives";
-import { site } from "@/lib/site";
+import { Band, Split, Prose, Ledger, Facts, TextHero, CtaBand, TextLink, h2, serif } from "@/components/blocks";
+import { site, cta } from "@/lib/site";
+
+const TITLE = "About MorningEdge Systems | Business Performance Firm, Lagos";
+const DESCRIPTION =
+  "MorningEdge is a Lagos business performance firm improving productivity and operations through AI, automation and business systems. Founder-led by Olamilekan E. Wealth, ERPNext-certified.";
 
 export const metadata: Metadata = {
-  title: "About",
-  description:
-    "MorningEdge is a founder-led business operations firm in Lagos, led by Olamilekan E. Wealth, with a specialist delivery network for implementation and engineering.",
+  // absolute: the brand is already in the title, so skip the template suffix.
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
   alternates: { canonical: `${site.url}/about` },
-  openGraph: { title: "About | MorningEdge Systems", url: `${site.url}/about` },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: `${site.url}/about` },
 };
 
-const beliefs = [
-  ["People who perform.", "We make your staff produce more in the tools they already own."],
-  ["Systems that hold.", "We put the operation on software that does the work and holds the numbers."],
-  ["Businesses that execute.", "The two together are not a slogan. They are the outcome we sign for."],
+const differences = [
+  { name: "The business comes first.", body: "We start with the problem in front of you and choose the technology after." },
+  { name: "Diagnosis before any build.", body: "We understand the organisation before we recommend anything." },
+  { name: "People and systems together.", body: "A system nobody uses returns nothing, so adoption is part of every engagement." },
+  { name: "Measured execution.", body: "We set a baseline, agree the indicators and report against them at day 30, 60 and 90." },
+  { name: "Built around your business.", body: "We fit the technology to your processes." },
 ];
 
 export default function AboutPage() {
   return (
     <>
-      {/* HERO */}
-      <section className="border-b border-(--line)">
-        <Container className="py-20 lg:py-28">
-          <Reveal className="max-w-4xl">
-            <h1 className="mt-5 text-balance text-4xl leading-[1.08] sm:text-5xl lg:text-6xl">
-              A business operations firm, built to be accountable.
-            </h1>
-            <p className="measure mt-8 text-lg leading-relaxed text-(--ink-soft)">
-              MorningEdge works on the two places a company loses output. Its people, and its systems. We
-              are deliberately small, so that one person stays accountable for whether the work gets used.
+      <TextHero title="Better business performance is built.">
+        <p>
+          MorningEdge helps organisations raise productivity, run tighter operations and compete harder
+          through AI, automation and business systems.
+        </p>
+        <p className="mt-5">
+          We work with owners, executives and their teams to find where the business is losing output, then
+          build and measure what fixes it.
+        </p>
+      </TextHero>
+
+      {/* ── PHILOSOPHY ── */}
+      <Band alt>
+        <Split title="Better people. Better systems. Better business performance.">
+          <Prose>
+            <p>
+              A business cannot scale on individual effort alone. It needs people with the right capabilities,
+              processes that hold steady, and systems that show what is happening.
             </p>
+            <p>So we work on two connected fronts:</p>
+            <ul className="border-t border-(--line)">
+              <li className="border-b border-(--line) py-4">
+                <span className="text-(--ink)">People:</span> workforce productivity, AI training and team
+                enablement.
+              </li>
+              <li className="border-b border-(--line) py-4">
+                <span className="text-(--ink)">Systems:</span> AI integration, automation, ERP and business
+                applications.
+              </li>
+            </ul>
+            <p>The result is a business better equipped to execute, grow and scale.</p>
+          </Prose>
+        </Split>
+      </Band>
+
+      {/* ── MISSION AND VISION ── */}
+      <Band>
+        <div className="grid grid-cols-1 gap-14 md:grid-cols-2 md:gap-16">
+          <Reveal>
+            <div className="border-t border-(--gold)/50 pt-6">
+              <p className="text-sm text-(--gold)">Mission</p>
+              <p className="mt-5 text-[1.75rem] leading-[1.2] text-(--ink) lg:text-[2.1rem]" style={serif}>
+                To help businesses make more, waste less and compete better, through people and systems that
+                work together.
+              </p>
+            </div>
           </Reveal>
-        </Container>
-      </section>
+          <Reveal delay={90}>
+            <div className="border-t border-(--gold)/50 pt-6">
+              <p className="text-sm text-(--gold)">Vision</p>
+              <p className="mt-5 text-[1.75rem] leading-[1.2] text-(--ink) lg:text-[2.1rem]" style={serif}>
+                To be the firm African businesses trust to turn technology into measurable performance.
+              </p>
+            </div>
+          </Reveal>
+        </div>
+      </Band>
 
-      {/* TRIAD */}
-      <section className="border-b border-(--line)">
-        <Container className="py-20 lg:py-24">
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
-            {beliefs.map(([t, d], i) => (
-              <Reveal key={t} delay={i * 80}>
-                <div className="flex flex-col gap-2 border-t-2 border-(--navy-text) pt-5">
-                  <h2 className="text-2xl">{t}</h2>
-                  <p className="text-[15px] leading-relaxed text-(--ink-soft)">{d}</p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </Container>
-      </section>
+      {/* ── WHAT MAKES US DIFFERENT ── */}
+      <Band alt>
+        <Split
+          title="What makes us different."
+          lead="We claim only what we have delivered. Partner track record is cited as partner track record."
+        >
+          <Ledger items={differences} numbered />
+        </Split>
+      </Band>
 
-      {/* FOUNDER */}
-      <section className="border-b border-(--line)">
-        <Container className="py-20 lg:py-24">
-          <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-5 lg:gap-16">
-            <Reveal className="lg:col-span-2">
-              <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-(--line) shadow-soft-lg">
+      {/* ── LEADERSHIP ── */}
+      <Band>
+        <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-20">
+          <Reveal className="lg:col-span-5">
+            <div className="gilt">
+              <div className="photo-frame aspect-[4/5]">
                 <Image
                   src="/pictures/IMG_686.jpeg"
                   alt="Olamilekan E. Wealth, founder of MorningEdge"
@@ -67,93 +109,63 @@ export default function AboutPage() {
                   sizes="(max-width: 1024px) 100vw, 40vw"
                 />
               </div>
+            </div>
+          </Reveal>
+          <div className="lg:col-span-7">
+            <Reveal>
+              <p className="text-sm text-(--gold)">Leadership</p>
+              <h2 className={`${h2} mt-4`}>Olamilekan E. Wealth</h2>
+              <p className="mt-3 text-lg text-(--ink-soft)">Founder and Lead Consultant</p>
             </Reveal>
-            <Reveal delay={100} className="lg:col-span-3">
-              <h2 className="mt-5 text-3xl leading-tight sm:text-4xl">Olamilekan E. Wealth</h2>
-              <div className="measure mt-6 flex flex-col gap-4 text-[15px] leading-relaxed text-(--ink-soft)">
+            <div className="mt-8">
+              <Prose>
                 <p>
                   Olamilekan is a business operations executive and AI systems consultant. He works with
                   founders and executives to design the systems that turn effort into output, and he leads
-                  architecture, scoping and the adoption contract on every MorningEdge engagement.
+                  scoping, architecture and the adoption contract on every MorningEdge engagement.
                 </p>
                 <p>
-                  He is ERPNext-certified. Implementation, development and engineering are carried by a
-                  specialist delivery network working to a written standard. That keeps the capability deep
-                  and the accountability single.
+                  He is ERPNext-certified, and has trained corporate teams on practical AI in the workplace.
+                  Implementation and engineering are carried by a specialist delivery network under signed
+                  agreements, with back-to-back service levels. That keeps the capability deep and the
+                  accountability with one person.
                 </p>
-                <p>
-                  He is also a writer and speaker on strategy, leadership and the discipline of execution.
-                  That work runs under his own name, never on a commercial proposal.
-                </p>
-              </div>
-            </Reveal>
-          </div>
-        </Container>
-      </section>
-
-      {/* DELIVERY NETWORK */}
-      <section className="border-b border-(--line)">
-        <Container className="py-20 lg:py-24">
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-3 lg:gap-16">
-            <Reveal>
-              <h2 className="mt-5 text-3xl leading-tight">Prime contractor, specialist network.</h2>
-            </Reveal>
-            <Reveal delay={100} className="lg:col-span-2">
-              <div className="measure flex flex-col gap-4 text-[15px] leading-relaxed text-(--ink-soft)">
-                <p>
-                  MorningEdge is the prime contractor. Specialist capability, ERPNext implementation and AI
-                  engineering, is delivered through a named delivery network under signed agreements, with
-                  back-to-back service levels and confidentiality that flows down to every partner.
-                </p>
-                <p>
-                  It is how firms this size deliver serious work without pretending to be a large team. You
-                  contract with one accountable owner. Behind that owner sits certified capability with a
-                  second name for every function.
-                </p>
-              </div>
-            </Reveal>
-          </div>
-        </Container>
-      </section>
-
-      {/* REGISTERED */}
-      <section className="border-b border-(--line)">
-        <Container className="py-16 lg:py-20">
-          <Reveal>
-            <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-(--ink-faint)">Registered entity</p>
-                <p className="mt-2 text-[15px] text-(--ink)">{site.legalName}</p>
-                <p className="text-[15px] text-(--ink)">{site.rc}</p>
-              </div>
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-(--ink-faint)">Founded</p>
-                <p className="mt-2 text-[15px] text-(--ink)">{site.founded}</p>
-              </div>
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-(--ink-faint)">Registered office</p>
-                <p className="mt-2 text-[15px] text-(--ink)">{site.registeredOffice}</p>
-              </div>
+              </Prose>
             </div>
-          </Reveal>
-        </Container>
-      </section>
+            <Reveal className="mt-8">
+              <TextLink href={site.linkedin} external>
+                MorningEdge on LinkedIn
+              </TextLink>
+            </Reveal>
+          </div>
+        </div>
+      </Band>
 
-      {/* CTA */}
-      <section className="section-glow">
-        <Container className="py-20 lg:py-28">
-          <Reveal className="max-w-3xl">
-            <h2 className="text-3xl leading-tight sm:text-4xl">Bring us the work that keeps failing to stick.</h2>
-            <p className="mt-6 text-lg leading-relaxed text-(--ink-soft)">
-              A diagnostic tells you what we would do and whether it is worth doing. If we are not the right
-              firm, we will say so plainly.
+      {/* ── WHERE WE WORK ── */}
+      <Band alt>
+        <Split title="Where we work.">
+          <Prose>
+            <p>
+              MorningEdge is based in Lagos and works with organisations across Nigeria, on site and remotely.
+              Our programmes already run virtually for participants outside Lagos. We aim to serve businesses
+              across Africa as the firm grows.
             </p>
-            <div className="mt-10">
-              <ButtonLink href="/contact">Book a diagnostic <ArrowRight size={16} /></ButtonLink>
-            </div>
+          </Prose>
+          <Reveal className="mt-10">
+            <Facts
+              rows={[
+                ["Registered entity", `${site.legalName}, ${site.rc}`],
+                ["Founded", site.founded],
+                ["Registered office", site.registeredOffice],
+              ]}
+            />
           </Reveal>
-        </Container>
-      </section>
+        </Split>
+      </Band>
+
+      <CtaBand title="Let's build a business that performs better." primary={{ href: cta.href, label: "Start a Conversation" }}>
+        Tell us where the business is losing output. We will tell you plainly whether we can help.
+      </CtaBand>
     </>
   );
 }

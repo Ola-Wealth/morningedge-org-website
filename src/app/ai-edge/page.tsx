@@ -54,7 +54,7 @@ export default function AiEdgePage() {
         alt="Olamilekan E. Wealth speaking to a room during an AI training session"
         imagePosition="object-[center_30%]"
         primary={{ href: "/scorecard", label: "Check your AI exposure" }}
-        secondary={{ href: "/contact", label: "Book a diagnostic" }}
+        secondary={{ href: "/contact", label: "Book a Consultation" }}
       />
 
       {/* WHY COPILOT */}
@@ -172,7 +172,7 @@ export default function AiEdgePage() {
               get of how your people actually work. Book it.
             </p>
             <div className="mt-10 flex flex-wrap gap-3">
-              <ButtonLink href="/contact">Book a diagnostic <ArrowRight size={16} /></ButtonLink>
+              <ButtonLink href="/contact">Book a Consultation <ArrowRight size={16} /></ButtonLink>
               <ButtonLink href="/scorecard" variant="secondary">Check your AI exposure</ButtonLink>
             </div>
           </Reveal>

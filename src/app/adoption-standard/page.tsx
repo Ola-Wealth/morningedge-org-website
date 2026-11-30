@@ -132,7 +132,7 @@ export default function AdoptionStandardPage() {
               tell you what we can commit to, in writing.
             </p>
             <div className="mt-10 flex flex-wrap gap-3">
-              <ButtonLink href="/contact">Book a diagnostic <ArrowRight size={16} /></ButtonLink>
+              <ButtonLink href="/contact">Book a Consultation <ArrowRight size={16} /></ButtonLink>
               <ButtonLink href="/scorecard" variant="secondary">Check your AI exposure</ButtonLink>
             </div>
           </Reveal>

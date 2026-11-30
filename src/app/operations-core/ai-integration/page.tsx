@@ -198,7 +198,7 @@ export default function AiIntegrationPage() {
               works, we build. If your platform already does part of it, we tell you. Book the diagnostic.
             </p>
             <div className="mt-10">
-              <ButtonLink href="/contact">Book a diagnostic <ArrowRight size={16} /></ButtonLink>
+              <ButtonLink href="/contact">Book a Consultation <ArrowRight size={16} /></ButtonLink>
             </div>
           </Reveal>
         </Container>

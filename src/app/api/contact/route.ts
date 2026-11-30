@@ -46,6 +46,7 @@ export async function POST(request: Request) {
   const entities = (body.entities || "").trim();
   const systems = (body.systems || "").trim();
   const pillar = (body.pillar || "").trim();
+  const contactMethod = (body.contactMethod || "").trim();
   const timestamp = new Date().toISOString();
 
   // Compose a full detail block so the current sheet/notification captures
@@ -55,9 +56,10 @@ export async function POST(request: Request) {
     `Staff: ${employees || "Not provided"}`,
     `Entities: ${entities || "Not provided"}`,
     `Current systems: ${systems || "Not provided"}`,
-    `Here for: ${pillar || "Not provided"}`,
+    `Main challenge: ${pillar || "Not provided"}`,
+    `Preferred contact: ${contactMethod || "Not provided"}`,
     "",
-    `What is breaking:`,
+    `In their words:`,
     breaking,
   ].join("\n");
 
@@ -75,6 +77,7 @@ export async function POST(request: Request) {
     entities,
     systems,
     pillar,
+    contactMethod,
     breaking,
     autoresponse: true,
   };

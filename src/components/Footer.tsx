@@ -5,16 +5,17 @@ import { FacebookIcon, InstagramIcon, LinkedInIcon, WhatsAppIcon } from "./Socia
 const socialIcon = { LinkedIn: LinkedInIcon, Facebook: FacebookIcon, Instagram: InstagramIcon } as const;
 
 const pillarLinks = [
-  { href: "/ai-edge", label: "The AI Edge" },
-  { href: "/operations-core/erp", label: "Enterprise Resource Planning" },
-  { href: "/operations-core/ai-integration", label: "AI Integration" },
+  { href: "/services#revenue", label: "Revenue Growth & Automation" },
+  { href: "/services#operations", label: "Operations & ERPNext" },
+  { href: "/services#workforce", label: "Workforce & Enterprise AI" },
   { href: "/adoption-standard", label: "The Adoption Standard" },
 ];
 
 const firmLinks = [
-  { href: "/approach", label: "Approach" },
+  { href: "/", label: "Home" },
+  { href: "/services", label: "Services" },
   { href: "/about", label: "About" },
-  { href: "/contact", label: "Contact" },
+  { href: "/contact", label: "Book a Consultation" },
 ];
 
 export default function Footer() {
@@ -28,7 +29,7 @@ export default function Footer() {
               <span className="mt-1 text-xs font-medium uppercase tracking-[0.22em] text-[#B4AE9E]">Systems</span>
             </span>
             <p className="max-w-xs text-sm leading-relaxed text-[#B4AE9E]">
-              We build business operations. We make the people produce more, and we put the company on one system. Two products. One outcome.
+              Make More. Waste Less. Compete Better. Business performance through AI, automation and business systems, from Lagos.
             </p>
             <div className="flex flex-col gap-1.5 text-sm">
               <a href={`mailto:${site.email}`} className="text-[#B4AE9E] transition-colors hover:text-white">
@@ -71,7 +72,7 @@ export default function Footer() {
           </div>
 
           <nav className="flex flex-col gap-3" aria-label="Services">
-            <p className="mb-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8A8578]">What we do</p>
+            <p className="mb-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8A8578]">Services</p>
             {pillarLinks.map((l) => (
               <Link key={l.href} href={l.href} className="text-sm text-[#B4AE9E] transition-colors hover:text-white">
                 {l.label}
@@ -79,8 +80,8 @@ export default function Footer() {
             ))}
           </nav>
 
-          <nav className="flex flex-col gap-3" aria-label="Firm">
-            <p className="mb-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8A8578]">Firm</p>
+          <nav className="flex flex-col gap-3" aria-label="Company">
+            <p className="mb-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8A8578]">Company</p>
             {firmLinks.map((l) => (
               <Link key={l.href} href={l.href} className="text-sm text-[#B4AE9E] transition-colors hover:text-white">
                 {l.label}

@@ -136,7 +136,7 @@ export default function ErpPage() {
               credited to the build if you go ahead. Book it.
             </p>
             <div className="mt-10">
-              <ButtonLink href="/contact">Book a diagnostic <ArrowRight size={16} /></ButtonLink>
+              <ButtonLink href="/contact">Book a Consultation <ArrowRight size={16} /></ButtonLink>
             </div>
           </Reveal>
         </Container>
