@@ -152,7 +152,10 @@ export default function HomePage() {
         <Container className="relative pt-16 pb-16 lg:pt-24 lg:pb-24">
           <div className="text-center">
             <h1 className="hero-title rise text-balance text-[2.6rem] leading-[1.04] tracking-[-0.03em] sm:text-6xl lg:text-[4.5rem]">
-              Make More. Waste Less. Compete Better.
+              {/* Each phrase stays whole, so a line only ever breaks between them. */}
+              <span className="whitespace-nowrap">Make More.</span>{" "}
+              <span className="whitespace-nowrap">Waste Less.</span>{" "}
+              <span className="whitespace-nowrap">Compete Better.</span>
             </h1>
             <p className="hero-sub rise mx-auto mt-6 max-w-3xl text-lg leading-relaxed [--d:120ms] sm:mt-8 sm:text-xl sm:leading-[1.5] lg:text-[1.35rem]">
               We help businesses increase revenue capacity, cut operating costs and get more done with the
