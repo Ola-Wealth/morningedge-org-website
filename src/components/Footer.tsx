@@ -1,5 +1,8 @@
 import Link from "next/link";
-import { site, nav } from "@/lib/site";
+import { site, socials, whatsappHref } from "@/lib/site";
+import { FacebookIcon, InstagramIcon, LinkedInIcon, WhatsAppIcon } from "./SocialIcons";
+
+const socialIcon = { LinkedIn: LinkedInIcon, Facebook: FacebookIcon, Instagram: InstagramIcon } as const;
 
 const pillarLinks = [
   { href: "/ai-edge", label: "The AI Edge" },
@@ -34,7 +37,36 @@ export default function Footer() {
               <a href={site.phoneHref} className="text-[#B4AE9E] transition-colors hover:text-white">
                 {site.phone}
               </a>
+              <a href={whatsappHref()} target="_blank" rel="noopener noreferrer" className="text-[#B4AE9E] transition-colors hover:text-white">
+                WhatsApp {site.whatsappDisplay}
+              </a>
               <span className="text-[#B4AE9E]">{site.location}</span>
+            </div>
+            <div className="flex items-center gap-2">
+              {socials.map((s) => {
+                const Icon = socialIcon[s.label];
+                return (
+                  <a
+                    key={s.label}
+                    href={s.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`MorningEdge on ${s.label}`}
+                    className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-[#B4AE9E] transition-colors hover:border-white/40 hover:text-white"
+                  >
+                    <Icon />
+                  </a>
+                );
+              })}
+              <a
+                href={whatsappHref()}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="MorningEdge on WhatsApp"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-[#B4AE9E] transition-colors hover:border-white/40 hover:text-white"
+              >
+                <WhatsAppIcon size={18} />
+              </a>
             </div>
           </div>
 
@@ -54,14 +86,6 @@ export default function Footer() {
                 {l.label}
               </Link>
             ))}
-            <a
-              href={site.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sm text-[#B4AE9E] transition-colors hover:text-white"
-            >
-              LinkedIn
-            </a>
           </nav>
         </div>
 

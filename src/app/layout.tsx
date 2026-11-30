@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CookieNotice from "@/components/CookieNotice";
+import WhatsAppButton from "@/components/WhatsAppButton";
 import { site } from "@/lib/site";
 
 const fraunces = Fraunces({
@@ -118,7 +119,7 @@ const orgJsonLd = {
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "ERPNext implementation", url: `${site.url}/operations-core/erp` } },
     ],
   },
-  sameAs: [site.linkedin],
+  sameAs: [site.linkedin, site.facebook, site.instagram],
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -142,6 +143,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
+        <WhatsAppButton />
         <CookieNotice />
       </body>
     </html>
