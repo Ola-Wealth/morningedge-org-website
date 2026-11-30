@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import PageHero from "@/components/PageHero";
+import ServiceTrail from "@/components/ServiceTrail";
 import { Container, ButtonLink } from "@/components/primitives";
 import { site } from "@/lib/site";
 
@@ -18,13 +19,13 @@ const lines = [
   {
     title: "Enterprise Resource Planning",
     line: "One system holding every operation and every naira.",
-    body: "A centralised operating system built on ERPNext. Open source, so you own the system and pay for the work, not the licence. Configured for Nigerian reality: naira, VAT, WHT, FIRS, multi-entity consolidation, NDPA.",
+    body: "A centralised operating system built on ERPNext. Open source, so you own the system and pay only for the work. Configured for Nigerian reality: naira, VAT, WHT, FIRS, multi-entity consolidation, NDPA.",
     buyer: "Managing Director, Group CEO, Finance Director",
     href: "/operations-core/erp",
   },
   {
     title: "AI Integration",
-    line: "AI that does the job, not AI that assists a person doing it.",
+    line: "AI placed inside the work itself.",
     body: "Two kinds of work. Agents and automation placed inside the workflows you already run, which is what people mean by AI adoption: support cases answered and closed, invoices read and posted, exceptions flagged, reports produced. And AI built on your own documents and records, answering from your material with the source attached, inside your own environment. A department head can sign a pilot.",
     buyer: "Managing Director, COO, Head of Customer Experience",
     href: "/operations-core/ai-integration",
@@ -34,9 +35,10 @@ const lines = [
 export default function OperationsCorePage() {
   return (
     <>
+      <ServiceTrail category="Operational Efficiency & Business Systems" anchor="operations" page="The Operations Core" path="/operations-core" />
       <PageHero
         title="Software that does the work."
-        lead="The Operations Core puts capability into your software. The system holds the operation, instead of a person holding it in their head or their spreadsheet. Two service lines, one system of record and one AI, and neither requires the other."
+        lead="The Operations Core is our software work. We put the operation on one system, and we place AI and automation inside the workflows you already run, so the system holds the work instead of a person holding it in a spreadsheet. You can start with either."
         image="/pictures/about-header.jpg"
         alt="A team reviewing the operation together at a table"
         imagePosition="object-[center_30%]"
@@ -75,14 +77,14 @@ export default function OperationsCorePage() {
       <section className="border-b border-(--line)">
         <Container className="py-20 lg:py-24">
           <Reveal>
-            <h2 className="mt-5 max-w-2xl text-3xl leading-tight sm:text-4xl">Four rules we do not bend.</h2>
+            <h2 className="mt-5 max-w-2xl text-3xl leading-tight sm:text-4xl">How we work on every build.</h2>
           </Reveal>
           <div className="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2">
             {[
-              ["Nobody buys a build without a diagnostic.", "It is not optional and it is not free. The diagnostic sets the baseline every promise is measured against."],
-              ["Sustain and run are quoted inside the build.", "Never sold afterwards. The cost of keeping the thing alive is on the table from the first proposal."],
+              ["Nobody buys a build without a diagnostic.", "The diagnostic is paid, and its fee is credited to the build. It sets the baseline every promise is measured against."],
+              ["Support and running costs are quoted inside the build.", "The cost of keeping the system alive is on the table from the first proposal, never sold afterwards."],
               ["No agent goes live without a pilot.", "The pilot proves the work is contained before you commit to the full build."],
-              ["We claim only what we have delivered.", "Partner track record is cited as partner track record. Nothing is dressed up as our own go-live until it is."],
+              ["We claim only what we have delivered.", "Partner track record is cited as partner track record. We call a go-live ours only once we have delivered it."],
             ].map(([t, d], i) => (
               <Reveal key={t} delay={(i % 2) * 100}>
                 <div className="flex flex-col gap-2 border-t-2 border-(--navy-text) pt-5">

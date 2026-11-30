@@ -14,21 +14,21 @@ export const metadata: Metadata = {
 
 const rows = [
   {
-    label: "The AI Edge",
+    label: "Workforce AI training",
     note: "Measures whether people use the tool.",
     d30: "Named participants using the tool weekly in live work",
     d60: "Hours returned per function against baseline",
     d90: "Function-level workflows running without us",
   },
   {
-    label: "Core · System of record",
+    label: "ERP · System of record",
     note: "Measures whether the operation runs on the system.",
     d30: "Named users transacting in the system",
     d60: "Transactions posted inside the system versus outside it",
     d90: "Time to close the month against baseline",
   },
   {
-    label: "Core · Systems that act",
+    label: "AI agents and automation",
     note: "Measures whether the tool no longer needs the people.",
     d30: "Containment rate, cases closed without a human",
     d60: "Escalation quality and error rate on closed cases",
@@ -60,12 +60,12 @@ export default function AdoptionStandardPage() {
         <Container className="py-20 lg:py-24">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-3 lg:gap-16">
             <Reveal>
-              <h2 className="mt-5 text-3xl leading-tight">Attendance is not adoption. Go-live is not adoption.</h2>
+              <h2 className="mt-5 text-3xl leading-tight">Adoption means the work gets used.</h2>
             </Reveal>
             <Reveal delay={100} className="lg:col-span-2">
               <div className="measure flex flex-col gap-4 text-[15px] leading-relaxed text-(--ink-soft)">
                 <p>
-                  A room full of trained staff who never open the tool is a cost, not a return. A system that
+                  A room full of trained staff who never open the tool is a cost with no return. A system that
                   goes live and sits unused is worse, because it was expensive. The gap between delivery and
                   use is where most of this market quietly fails.
                 </p>

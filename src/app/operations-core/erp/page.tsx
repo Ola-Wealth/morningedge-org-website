@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ArrowRight } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import PageHero from "@/components/PageHero";
+import ServiceTrail from "@/components/ServiceTrail";
 import { Container, ButtonLink } from "@/components/primitives";
 import { site } from "@/lib/site";
 
@@ -21,7 +22,7 @@ const serviceJsonLd = {
   provider: { "@type": "Organization", name: "MorningEdge Systems", url: site.url },
   areaServed: { "@type": "Country", name: "Nigeria" },
   description:
-    "ERPNext configured for Nigerian compliance and multi-entity consolidation. Diagnostic, build, rollout and sustain, delivered against the Adoption Standard.",
+    "ERPNext configured for Nigerian compliance and multi-entity consolidation. Diagnostic, build, rollout and support, delivered against the Adoption Standard.",
 };
 
 const compliance = ["Naira", "VAT", "WHT", "FIRS", "Multi-entity consolidation", "NDPA"];
@@ -30,7 +31,7 @@ const ladder = [
   { name: "Operations Diagnostic", shape: "Three weeks. Process map, systems audit, adoption baseline, prioritised roadmap, working prototype. Credited to the build within 60 days.", price: "On application" },
   { name: "The Build", shape: "Configuration, data migration, compliance, integrations, go-live. Priced by entity count and module scope.", price: "On application" },
   { name: "Rollout", shape: "Role-based training to the Adoption Standard. Internal champions. Train-the-trainer.", price: "On application" },
-  { name: "Sustain", shape: "Annual maintenance, hosting, upgrades, support SLA, quarterly review.", price: "On application" },
+  { name: "Support and running", shape: "Annual maintenance, hosting, upgrades, support SLA, quarterly review.", price: "On application" },
 ];
 
 export default function ErpPage() {
@@ -38,6 +39,7 @@ export default function ErpPage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }} />
 
+      <ServiceTrail category="Operational Efficiency & Business Systems" anchor="operations" page="ERPNext implementation" path="/operations-core/erp" />
       <PageHero
         title="Nobody can say what the group made last month without a meeting."
         lead="The numbers live in twelve spreadsheets across four departments. The books close three weeks late. We put the whole operation on one system, so the ledger answers the question instead of a meeting."
@@ -51,7 +53,7 @@ export default function ErpPage() {
         <Container className="py-20 lg:py-24">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-3 lg:gap-16">
             <Reveal>
-              <h2 className="mt-5 text-3xl leading-tight">You own the system. You pay for the work, not the licence.</h2>
+              <h2 className="mt-5 text-3xl leading-tight">You own the system and pay only for the work.</h2>
             </Reveal>
             <Reveal delay={100} className="lg:col-span-2">
               <div className="measure flex flex-col gap-4 text-[15px] leading-relaxed text-(--ink-soft)">
@@ -75,7 +77,7 @@ export default function ErpPage() {
       <section className="border-b border-(--line)">
         <Container className="py-20 lg:py-24">
           <Reveal>
-            <h2 className="mt-5 max-w-2xl text-3xl leading-tight sm:text-4xl">Compliance is built in, not bolted on.</h2>
+            <h2 className="mt-5 max-w-2xl text-3xl leading-tight sm:text-4xl">Compliance is built in from day one.</h2>
           </Reveal>
           <div className="mt-12 flex flex-wrap gap-3">
             {compliance.map((c, i) => (
@@ -93,7 +95,7 @@ export default function ErpPage() {
       <section className="border-b border-(--line)">
         <Container className="py-20 lg:py-24">
           <Reveal>
-            <h2 className="mt-5 max-w-2xl text-3xl leading-tight sm:text-4xl">Diagnostic first. Then build, rollout, sustain.</h2>
+            <h2 className="mt-5 max-w-2xl text-3xl leading-tight sm:text-4xl">Diagnose, build, roll out, then keep it running.</h2>
           </Reveal>
           <div className="card-sheen mt-12 overflow-hidden rounded-2xl border border-(--line) bg-(--surface) shadow-soft">
             {ladder.map((o, i) => (

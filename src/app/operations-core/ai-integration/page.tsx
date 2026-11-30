@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ArrowRight } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import PageHero from "@/components/PageHero";
+import ServiceTrail from "@/components/ServiceTrail";
 import { Container, ButtonLink } from "@/components/primitives";
 import { site } from "@/lib/site";
 
@@ -35,9 +36,9 @@ const halves = [
     body: "AI placed inside a process the business runs today, so a step that needed a person no longer does. Nothing about how you work has to be rebuilt around it. The test is simple: a step that used to need somebody still needs somebody, or it does not.",
   },
   {
-    kicker: "Your own AI, not a rented one",
+    kicker: "Your own AI",
     title: "AI built on your own documents and records",
-    body: "A public chatbot knows nothing about your business. This is the opposite: your policies, contracts, records and files become AI that answers from them and shows where each answer came from, running inside your environment under your own governance.",
+    body: "A public chatbot knows nothing about your business. Here your policies, contracts, records and files become AI that answers from them and shows where each answer came from, running inside your environment under your own governance.",
   },
 ];
 
@@ -52,7 +53,7 @@ const workflows = [
   ["Customer support agents", "A support agent that resolves cases on your channel, with a defined containment target and a clean handoff to a person when it is out of depth."],
   ["Document capture and posting", "Invoices, receipts and forms read, extracted and posted into the system without a person retyping them."],
   ["Exception detection", "The system watches the flow and flags what is wrong, instead of a manager finding it a week later."],
-  ["Report generation", "The report assembles itself from the source, so Monday starts with a report to read, not a report to build."],
+  ["Report generation", "The report assembles itself from the source, so Monday starts with a report ready to read."],
 ];
 
 const offers = [
@@ -63,7 +64,7 @@ const offers = [
 ];
 
 const rules = [
-  ["It runs on a meter.", "Model usage is a permanent monthly cost. We price build, plus run, plus monitoring. Never a one-off fee that hides what it costs to keep alive."],
+  ["It runs on a meter.", "Model usage is a permanent monthly cost. We price build, plus run, plus monitoring. You see what it costs to keep alive before you sign."],
   ["It acts unsupervised.", "A wrong answer to a customer is your liability. Every contract carries a confidence threshold, a human escalation path, and a logged audit trail."],
   ["We diagnose before we build.", "If you already run a helpdesk platform, part of this is configuring what you own. We establish that first, and charge for configuration if that is what it is."],
 ];
@@ -73,9 +74,10 @@ export default function AiIntegrationPage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }} />
 
+      <ServiceTrail category="Revenue Growth & Business Automation" anchor="revenue" page="AI Integration" path="/operations-core/ai-integration" />
       <PageHero
         title="Your people are doing work the software should do."
-        lead="AI Integration covers two things. Agents and automation placed inside the workflows you already run, and AI built on your own documents and records. The AI Edge teaches your people to use AI. AI Integration builds AI that does the job."
+        lead="AI Integration covers two things. Agents and automation placed inside the workflows you already run, and AI built on your own documents and records. Our workforce training teaches people to use AI. This work places AI inside the process itself."
         image="/pictures/IMG_342_2.jpeg"
         alt="A facilitator walking a team through reports on screen"
         imagePosition="object-[center_20%]"
@@ -110,7 +112,7 @@ export default function AiIntegrationPage() {
       <section className="border-b border-(--line)">
         <Container className="py-20 lg:py-24">
           <Reveal>
-            <h2 className="mt-5 max-w-2xl text-3xl leading-tight sm:text-4xl">Whole workflows, not suggestions.</h2>
+            <h2 className="mt-5 max-w-2xl text-3xl leading-tight sm:text-4xl">Whole workflows, carried end to end.</h2>
           </Reveal>
           <div className="mt-12 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-(--line) bg-(--line) shadow-soft md:grid-cols-2">
             {workflows.map(([t, d], i) => (

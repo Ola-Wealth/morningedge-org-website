@@ -3,6 +3,7 @@ import Image from "next/image";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import PageHero from "@/components/PageHero";
+import ServiceTrail from "@/components/ServiceTrail";
 import { Container, ButtonLink } from "@/components/primitives";
 import { site } from "@/lib/site";
 
@@ -29,7 +30,7 @@ const offers = [
   { name: "The Room", shape: "A free executive session or workshop. Where every engagement starts.", price: "Free" },
   { name: "Organisation-Wide AI Literacy", shape: "Multi-session, multi-function, train-the-trainer, with governance and an NDPA module.", price: "On application" },
   { name: "Function Tracks", shape: "Role-specific enablement for the functions below, delivered as standalone programmes.", price: "On application" },
-  { name: "The Boardroom Edge", shape: "The executive tier. The MD and his direct reports.", price: "On application" },
+  { name: "The Boardroom Edge", shape: "The executive tier. The MD and their direct reports.", price: "On application" },
   { name: "AI Edge Live Cohort", shape: "Open enrolment for individual professionals. Runs on the cohort site.", price: "Open enrolment" },
   { name: "Refresh and Onboard", shape: "Recurring. New hires, new tools, annual refresher.", price: "On application" },
 ];
@@ -47,9 +48,10 @@ export default function AiEdgePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }} />
 
+      <ServiceTrail category="Workforce Productivity & Enterprise AI" anchor="workforce" page="The AI Edge" path="/ai-edge" />
       <PageHero
         title="Your staff already have the tool. They have never opened it."
-        lead="The AI Edge puts capability into your people. They produce more using AI inside the tools you already pay for. Microsoft 365 Copilot, in Outlook, Excel, Word and Teams, where the work actually lives."
+        lead="The AI Edge is our workforce training programme. Your people learn to produce more with AI inside the tools you already pay for: Microsoft 365 Copilot in Outlook, Excel, Word and Teams, where the work actually lives."
         image="/pictures/training-stage.jpg"
         alt="Olamilekan E. Wealth speaking to a room during an AI training session"
         imagePosition="object-[center_30%]"
@@ -74,7 +76,7 @@ export default function AiEdgePage() {
             </Reveal>
             <div className="flex flex-col gap-6 lg:col-span-7">
               <Reveal>
-                <h2 className="text-3xl leading-tight">Not a chatbot. The tool on the desk.</h2>
+                <h2 className="text-3xl leading-tight">The tool already on the desk.</h2>
               </Reveal>
               <Reveal delay={100}>
                 <div className="measure flex flex-col gap-4 text-[15px] leading-relaxed text-(--ink-soft)">
@@ -84,9 +86,8 @@ export default function AiEdgePage() {
                     company already owns, on the tasks people do every day.
                   </p>
                   <p>
-                    Demonstrating in any other tool tells the room that the thing they already pay for is the
-                    consolation prize. It is not. It is the fastest return available, because the licence is
-                    already bought.
+                    Teaching in another tool would suggest the one they already pay for is second best. It is
+                    the fastest return available, because the licence is already bought.
                   </p>
                 </div>
               </Reveal>
@@ -129,7 +130,7 @@ export default function AiEdgePage() {
       <section className="border-b border-(--line)">
         <Container className="py-20 lg:py-24">
           <Reveal>
-            <h2 className="mt-5 max-w-2xl text-3xl leading-tight sm:text-4xl">Built for the function, not the crowd.</h2>
+            <h2 className="mt-5 max-w-2xl text-3xl leading-tight sm:text-4xl">Built around each function.</h2>
           </Reveal>
           <div className="mt-12 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-(--line) bg-(--line) shadow-soft sm:grid-cols-2 lg:grid-cols-3">
             {tracks.map((t, i) => (
