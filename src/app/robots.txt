@@ -1,0 +1,43 @@
+# MorningEdge Systems: www.morningedgesystems.com
+#
+# Search engines and AI systems are welcome to read, cite and summarise this site.
+# A plain-language summary for AI systems lives at /llms.txt
+#
+# Content Signals (https://contentsignals.org), the Cloudflare standard:
+#   search   = may index this site and show links and excerpts in search results
+#   ai-input = may use this site as a source when answering a question (retrieval, grounding)
+#   ai-train = may use this site to train or fine-tune models
+
+User-Agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /api/
+Disallow: /book/confirm
+
+# Search and AI crawlers, named so a blanket bot block upstream cannot catch them by accident.
+User-Agent: Googlebot
+User-Agent: Bingbot
+User-Agent: Applebot
+User-Agent: DuckDuckBot
+User-Agent: Google-Extended
+User-Agent: Applebot-Extended
+User-Agent: GPTBot
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: ClaudeBot
+User-Agent: Claude-SearchBot
+User-Agent: Claude-User
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: Meta-ExternalAgent
+User-Agent: Amazonbot
+User-Agent: DuckAssistBot
+User-Agent: MistralAI-User
+User-Agent: CCBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Allow: /llms.txt
+Disallow: /api/
+Disallow: /book/confirm
+
+Sitemap: https://www.morningedgesystems.com/sitemap.xml

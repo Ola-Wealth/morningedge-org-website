@@ -1,0 +1,76 @@
+# MorningEdge Systems
+
+> MorningEdge Systems is a business performance firm in Lagos, Nigeria. It helps organisations make more, waste less and compete better through AI adoption training, AI integration and workflow automation, CRM, and ERPNext implementation. Every engagement starts with a diagnostic and ends with usage measured at day 30, 60 and 90.
+
+- Registered entity: MorningEdge Dynamic Systems Limited, RC 9652432 (Corporate Affairs Commission, Nigeria)
+- Founded: 2022, Lagos. Incorporated in 2026.
+- Founder and Lead Consultant: Olamilekan E. Wealth, business operations executive and AI systems consultant, ERPNext-certified
+- Serves: businesses across Nigeria from about five staff upwards, on site and remotely. Groups of 50 to 500 staff usually come for ERP; smaller firms usually start with automation or Microsoft 365 Copilot training.
+- Contact: hello@morningedgesystems.com · +234 915 782 9728 · WhatsApp 0915 782 9728
+- Book a consultation: https://www.morningedgesystems.com/contact
+
+## What MorningEdge does
+
+MorningEdge works on two connected fronts. People: workforce productivity, AI training and team enablement. Systems: AI integration, automation, ERP and business applications. The services fall into three categories.
+
+### 1. Revenue Growth and Business Automation
+- AI-powered sales automation
+- CRM implementation
+- Workflow automation that connects processes and removes manual hand-offs
+- AI-powered customer service, with a person in charge
+- Custom software development
+
+### 2. Operational Efficiency and Business Systems (ERPNext)
+- ERPNext implementation and configuration, built on open-source ERPNext so the client owns the system and pays no licence fee
+- Configured for Nigerian requirements: naira, VAT, WHT, FIRS reporting, multi-entity consolidation and NDPA 2023
+- Finance and accounting, inventory and procurement, sales and customer management, management reporting
+
+### 3. Workforce Productivity and Enterprise AI
+- Microsoft 365 Copilot training in Outlook, Excel, Word, Teams and SharePoint, the tools most companies already pay for
+- Company-wide AI literacy, including a module on the Nigeria Data Protection Act (NDPA 2023)
+- Department programmes: Finance and Internal Audit, Human Capital Management, Product and Design, Brands and Communications, Sales
+- The Boardroom Edge: executive AI workshops for leadership teams
+- AI readiness, adoption consulting and AI governance
+
+### Custom AI builds
+- AI agents and workflow automation inside processes the business already runs: support agents, document capture and posting, exception detection, report generation, system-to-system automation
+- AI built on the client's own documents (retrieval-augmented generation, RAG): internal knowledge assistants that answer with sources attached, kept inside the client's environment under the client's governance
+
+## How an engagement runs
+
+1. Diagnose: study how the business runs, find where time and money leak, and record a baseline. The diagnostic is paid and its fee is credited to the build.
+2. Build: configure or build what the business needs, around how its people already work.
+3. Adopt: train the teams who will use it, inside their real work.
+4. Measure: track usage against the baseline at day 30, 60 and 90, and adjust.
+
+Commercial rules: no build is sold without a diagnostic; support and running are priced inside the build; no AI agent goes live without a pilot; MorningEdge claims only work it has delivered.
+
+## The Adoption Standard
+
+Training firms deliver attendance and implementers deliver go-live. MorningEdge writes a usage target into the contract, baselined before delivery and measured at day 30, 60 and 90.
+
+## Common questions
+
+- What does "AI adoption" mean in practice? Placing AI inside workflows a business already runs, and training staff to use AI tools they already own (such as Microsoft 365 Copilot) until usage is measurable.
+- Do we need to be using AI already? No. Most clients start with tools they already own and have never opened.
+- Can you work with the software we already have? Yes. MorningEdge starts from what is in place and recommends replacing a system only when the diagnostic shows it costs more to keep.
+- Can you implement ERPNext for our business? Yes: configured for Nigerian tax and reporting, with data migration and staff training. The client owns the system.
+- Do you provide ongoing support? Yes. Support and running are priced inside the build from the start.
+
+## Pages
+
+- [Home](https://www.morningedgesystems.com/): overview, the three service categories and how engagements run
+- [Services](https://www.morningedgesystems.com/services): every service, the approach and frequently asked questions
+- [About](https://www.morningedgesystems.com/about): philosophy, mission, leadership and registered details
+- [Book a Consultation](https://www.morningedgesystems.com/contact): consultation request form
+- [AI adoption training (The AI Edge)](https://www.morningedgesystems.com/ai-edge): Microsoft 365 Copilot training for staff, by function
+- [Enterprise AI and ERP](https://www.morningedgesystems.com/operations-core): ERP and AI integration for Nigerian businesses
+- [ERPNext implementation](https://www.morningedgesystems.com/operations-core/erp): ERP for groups and multi-entity businesses
+- [AI integration and AI agents](https://www.morningedgesystems.com/operations-core/ai-integration): workflow automation, agents and AI on your own documents
+- [The Adoption Standard](https://www.morningedgesystems.com/adoption-standard): how usage is measured and contracted
+
+## Optional
+
+- [AI Edge Live Cohort](https://aiedge.morningedgesystems.com): open-enrolment AI training cohort for individuals
+- [Privacy Notice](https://www.morningedgesystems.com/legal/privacy)
+- [LinkedIn](https://www.linkedin.com/company/morningedgesystems)
