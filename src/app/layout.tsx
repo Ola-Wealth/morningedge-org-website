@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CookieNotice from "@/components/CookieNotice";
+import Clarity from "@/components/Clarity";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { site } from "@/lib/site";
 
@@ -145,6 +146,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Footer />
         <WhatsAppButton />
         <CookieNotice />
+        <Clarity />
       </body>
     </html>
   );

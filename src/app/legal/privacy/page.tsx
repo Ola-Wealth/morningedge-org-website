@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalDoc eyebrow="Legal" title="Privacy Notice" updated="19 September 2026">
+    <LegalDoc eyebrow="Legal" title="Privacy Notice" updated="24 December 2026">
       <p>
         This notice explains how {site.legalName} ({site.rc}), trading as MorningEdge, collects and
         handles personal data through this website. It is written in line with the Nigeria Data
@@ -42,7 +42,7 @@ export default function PrivacyPage() {
 
       <h2>Cookies and stored preferences</h2>
       <p>
-        This site stores two small things in your browser, and nothing else:
+        This site always stores two small things in your browser:
       </p>
       <ul>
         <li>
@@ -58,6 +58,14 @@ export default function PrivacyPage() {
       <p>
         Neither is used to identify you or to track you. You can clear both at any time through your
         browser settings, and the site keeps working.
+      </p>
+      <p>
+        If you choose <strong>Accept all</strong>, the site also loads Microsoft Clarity, an analytics
+        service. Clarity sets its own cookies and records how pages are used: clicks, scrolling and
+        mouse movement, as heatmaps and session replays. It masks the text you type into forms. We use
+        it only to see which pages work and where visitors get stuck. If you choose{" "}
+        <strong>Essential only</strong>, Clarity never loads. To change your choice, clear this
+        site&apos;s cookies and the notice will ask you again.
       </p>
 
       <h2>Why we use it, and our lawful basis</h2>
@@ -76,6 +84,7 @@ export default function PrivacyPage() {
       <ul>
         <li>Vercel, which hosts this website and runs the form endpoint.</li>
         <li>Google Workspace, which records the enquiry and delivers the notification to our inbox.</li>
+        <li>Microsoft, which runs Clarity analytics for visitors who accept all cookies.</li>
       </ul>
       <p>
         These processors may store data outside Nigeria. Where they do, we rely on their contractual and

@@ -48,7 +48,8 @@ export default function CookieNotice() {
           </span>
           <p className="text-sm leading-relaxed text-(--ink-soft)">
             <span className="font-medium text-(--ink)">This site uses cookies.</span> One essential
-            cookie remembers your choice here. We set no advertising trackers. Read the{" "}
+            cookie remembers your choice here. If you accept all, Microsoft Clarity also records how
+            pages are used, so we can improve the site. We set no advertising trackers. Read the{" "}
             <Link href="/legal/privacy" className="text-(--navy-text) underline underline-offset-2">
               privacy notice
             </Link>
